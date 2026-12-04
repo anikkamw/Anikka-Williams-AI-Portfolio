@@ -31,10 +31,10 @@ Focuses on practical AI deployment, NLP, and medical computer vision triage syst
 - **Featured Project:** [MangeVision AI Diagnostic Tool](https://github.com/anikkamw/ITAI-2372-Artificial-Intel-Applications/blob/main/2372_Module_3_Anikka_Williams.ipynb) - Vision Transformer (ViT) & deep learning triage engine for animal dermatological classification.
 - **Key Deliverables:** Module 03 Healthcare AI Application Notebook.
 
-### Robot Operating System & Platforms in AI (ITAI 2374)
+### [Robot Operating System & Platforms in AI (ITAI 2374)](https://github.com/anikkamw/Anikka-Williams-ITAI2374-Robotics)
 Focuses on ROS/robotics platforms, sensor/input handling, and interactive embodied AI systems.
-- **Featured Project:** [Marmaduke Showcase](https://github.com/anikkamw/Anikka-Williams-ITAI2374-Robotics/tree/main/Marmaduke_Showcase) — Grounded SunFounder PiDog companion robot with upper-body/tail movement safeguards (`ALLOWED_ACTIONS` / `BLOCKED_ACTIONS`), `< 20 cm` ultrasonic proximity awareness, and keyboard/dictation fallback input.
-- **Repository:** [Anikka-Williams-ITAI2374-Robotics](https://github.com/anikkamw/Anikka-Williams-ITAI2374-Robotics)  
+- **Featured Project:** [Marmaduke Showcase](https://github.com/anikkamw/Anikka-Williams-ITAI2374-Robotics/tree/main/Marmaduke_Showcase) - Grounded SunFounder PiDog companion robot with upper-body/tail movement safeguards (`ALLOWED_ACTIONS` / `BLOCKED_ACTIONS`), `< 20 cm` ultrasonic proximity awareness, and keyboard/dictation fallback input.
+- **Key Deliverables:** Showcase Control Script (`marmaduke_showcase.py`), Project README, and Testing & Audio Notes.
 
 ## ✉️ Professional Contact
 - **LinkedIn:** [Anikka Williams](https://linkedin.com/in/anikkawilliams)
